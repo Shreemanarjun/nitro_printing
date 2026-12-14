@@ -2,7 +2,8 @@
 
 ### Changed
 
-- Nitrogen SDK 0.7.5 to 0.9.1 (`nitro` / `nitro_generator` / `nitrogen_cli`); all platform bridges regenerated. Desktop and web C++ impls move to the `NitroRecordWriter.toBuffer()` record API.
+- Nitrogen SDK 0.7.5 to 0.9.3 (`nitro` / `nitro_generator` / `nitrogen_cli`); all platform bridges regenerated. Desktop and web C++ impls move to the `NitroRecordWriter.toBuffer()` record API.
+- Linux builds bind their own C++ unwinder so exceptions no longer abort under Flutter 3.50.
 - Web is declared through the top-level pubspec `platforms:` list instead of a stub `pluginClass`; the `NitroPrintingWeb` no-op registrant and the `flutter_web_plugins` dependency are removed.
 - iOS/macOS podspec versions now track the package version.
 - Minimum supported Flutter is now declared as 3.29 (Dart 3.7) — the actual floor of `nitro` 0.9.x; verified with a fresh Flutter 3.29 app (Android build, macOS integration suites, web build) and on Flutter 3.50.
